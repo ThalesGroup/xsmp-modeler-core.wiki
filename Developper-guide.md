@@ -39,7 +39,7 @@ Now, all the projects in the Project Explorer should be valid.
 - **org.eclipse.xsmp.repository**: Xsmp Eclipse repository
 
 # Test your local changes
-A Launch configuration is provided to run an Eclipse Application with all your local changes: **Run** &rarr; **Run Configurations...** &rarr; **Eclipse Application** &rarr; **Launch Runtime Eclipse** &rarr; **Run**;
+A Launch configuration is provided to run an Eclipse Application with all your local changes: **Run** &rarr; **Run Configurations...** &rarr; **Eclipse Application** &rarr; **Launch Runtime Eclipse** &rarr; **Run**
 
 
 
