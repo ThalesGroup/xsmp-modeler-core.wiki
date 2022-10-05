@@ -1,6 +1,10 @@
 # Installation
 
-TODO: deploy the p2 repository on a dedicated server for installation from Eclipse or market place.
+1. From Github: Copy the link of the **org.eclipse.xsmp.repository** archive file from the releases [page](https://github.com/ThalesGroup/xsmp-modeler-core/releases). In **Window** &rarr; **Preferences** &rarr; **Install/Update** &rarr; **Available software** &rarr; **Add** create a new site called XSMP with location: `jar:<URL>!/` where `<URL>` is the archive link.
+
+e.g: `jar:https://github.com/ThalesGroup/xsmp-modeler-core/releases/download/xxx/org.eclipse.xsmp.repository-xxx.zip!/`
+
+2. From P2 repository: P2 repository is not yet available.
 
 # Project creation
 
