@@ -10,7 +10,7 @@ e.g: `jar:https://github.com/ThalesGroup/xsmp-modeler-core/releases/download/xxx
 
 Run the wizard from **File** &rarr; **New** &rarr; **Project...** &rarr; **Xsmp** &rarr; **Xsmpcat Project** and follow the instructions.
 
-In case you installed an MDK extension, a dedicated template should be available in the template selection page.
+In case you installed an additional Profile, a dedicated template should be available in the template selection page.
 
 
 # Catalogue file
