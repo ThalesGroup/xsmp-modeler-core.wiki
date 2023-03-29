@@ -46,4 +46,14 @@ Project dependencies are handled by the META-INF/MANIFEST.MF file in which you c
 For example, if you have a project A that requires an SMP type publicly defined in the catalogue of a project B, then you have to add in the MANIFEST.MF of the project A a dependency on the project B.
 
 
+# Command Line Interface
+
+Catalogue validation and generation can be performed from the command line.
+* get the CLI jar file for your tool or profile
+* check that java 11 is available
+* go in your project directory: `cd ~/eclipse_workspace/<project_name>`
+* run the CLI: `java -jar /path/to/cli.jar`
+
+To get a list of all available options, add the `--help` or `-h` argument: `java -jar /path/to/cli.jar -h`
+
 
