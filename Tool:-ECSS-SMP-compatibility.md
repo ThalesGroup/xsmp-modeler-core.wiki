@@ -14,4 +14,5 @@ To convert an smpcat file to xsmpcat using the CLI:
 The xsmpcat file will be generated in the **smdl** folder.
 
 If your project has dependencies to other projects, please add the path to these other projects with the -c option : `-c [project path 1] [project path 2] ...`
+
 To get a list of all available options, add the --help or -h argument.
