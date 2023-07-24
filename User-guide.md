@@ -1,10 +1,14 @@
 # Installation
 
+## Eclipse
+### Configure the update site
 1. From Github: Copy the link of the **org.eclipse.xsmp.repository** archive file from the releases [page](https://github.com/ThalesGroup/xsmp-modeler-core/releases). In **Window** &rarr; **Preferences** &rarr; **Install/Update** &rarr; **Available software** &rarr; **Add** create a new site called XSMP with location: `jar:<URL>!/` where `<URL>` is the archive link.
 
 e.g: `jar:https://github.com/ThalesGroup/xsmp-modeler-core/releases/download/xxx/org.eclipse.xsmp.repository-xxx.zip!/`
 
 2. From P2 repository: P2 repository is not yet available.
+### Install the plugins
+In **Help** &rarr; **Install new software...** select the XSMP update site. You can then select and install the XSMP plugins you need.
 
 # Project creation
 
